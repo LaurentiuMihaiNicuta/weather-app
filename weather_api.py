@@ -20,7 +20,7 @@ import requests
 # print(data)
 
 class WeatherApi:
-    API_KEY = "C4LSXWGTQ76STGNML4EA89YEU"
+    API_KEY = "USE YOUR OWN KEY HERE"
 
     def __init__(self,location):
         self.url = f"https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/{location}?unitGroup=metric&key={self.API_KEY}&contentType=json"
@@ -39,6 +39,7 @@ class WeatherApi:
 
     def get_data(self):
         return self.data
+
 
 
 
